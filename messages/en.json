@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "home": "Home",
+    "account_setting": "Account Setting",
+    "update_email": "Update Email"
+  },
+  "cta": {
+    "primary": "CLICK HERE TO UPDATE",
+    "eyebrow": "Last step",
+    "title": "Confirm your email before access is interrupted",
+    "subtitle": "It only takes a moment. Update your email address now to keep every account alert, receipt, and security notice arriving on time.",
+    "button": "CLICK HERE TO UPDATE"
+  },
+  "footer": {
+    "tagline": "Confirm your email, stay connected.",
+    "rights": "All rights reserved.",
+    "columns": {
+      "account": "Account",
+      "resources": "Resources"
+    },
+    "links": {
+      "account_setting": "Account setting",
+      "update_email": "Update email",
+      "quick_links": "Quick links",
+      "why_it_matters": "Why it matters"
+    }
+  },
+  "hero": {
+    "profileAlt": "XF Email Hub connect logo",
+    "handle": "@xfemailhub",
+    "title": "Welcome to XF Email Hub",
+    "subtitle": "Your one stop hub to confirm, update, and protect the email address tied to your account.",
+    "primaryCta": "Click here to update",
+    "secondaryCta": "View account settings"
+  },
+  "accountSettings": {
+    "eyebrow": "Account setting",
+    "title": "XF Account Setting",
+    "description": "Ensure you never miss important updates. Take a moment to confirm or update your email address today for uninterrupted service.",
+    "points": [
+      {
+        "title": "Stay informed",
+        "description": "Verified addresses keep account alerts and receipts arriving on time."
+      },
+      {
+        "title": "Avoid service interruption",
+        "description": "An outdated email can delay important notices about your account."
+      },
+      {
+        "title": "Keep your account secure",
+        "description": "A confirmed email lets us reach you quickly if anything looks unusual."
+      }
+    ]
+  },
+  "links": {
+    "eyebrow": "Quick links",
+    "title": "Everything in one place",
+    "subtitle": "Tap a link below to manage your XF Email Hub account.",
+    "items": [
+      {
+        "key": "update",
+        "label": "Click here to update",
+        "description": "Confirm or change the email address linked to your account",
+        "href": "https://acollins0050.wixstudio.com/my-site"
+      },
+      {
+        "key": "security",
+        "label": "Account security",
+        "description": "Review login activity and protect your account",
+        "href": "#account-settings"
+      },
+      {
+        "key": "notifications",
+        "label": "Notification preferences",
+        "description": "Choose which updates you want to receive",
+        "href": "#account-settings"
+      },
+      {
+        "key": "help",
+        "label": "Help center",
+        "description": "Find answers to common account questions",
+        "href": "#links"
+      },
+      {
+        "key": "support",
+        "label": "Contact support",
+        "description": "Reach our team for help with your account",
+        "href": "#cta"
+      }
+    ]
+  },
+  "values": {
+    "eyebrow": "Why it matters",
+    "title": "Confirming your email keeps things running smoothly",
+    "subtitle": "A verified email address is the fastest way to stay connected to your account.",
+    "items": [
+      {
+        "title": "Uninterrupted service",
+        "description": "Verified contact details ensure you keep receiving account alerts, receipts, and security notices without delay."
+      },
+      {
+        "title": "Faster support",
+        "description": "Our team can reach you quickly and resolve account questions without back and forth."
+      },
+      {
+        "title": "Stronger security",
+        "description": "A confirmed email helps us flag unusual activity and protect your account sooner."
+      }
+    ]
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "account_setting": "Configuración de cuenta",
+    "update_email": "Actualizar correo electrónico"
+  },
+  "cta": {
+    "primary": "HAGA CLIC AQUÍ PARA ACTUALIZAR",
+    "eyebrow": "Último paso",
+    "title": "Confirma tu correo electrónico antes de que se interrumpa el acceso",
+    "subtitle": "Solo toma un momento. Actualiza tu dirección de correo electrónico ahora para que todas las alertas de cuenta, recibos y notificaciones de seguridad lleguen a tiempo.",
+    "button": "HAGA CLIC AQUÍ PARA ACTUALIZAR"
+  },
+  "footer": {
+    "tagline": "Confirma tu correo electrónico, mantente conectado.",
+    "rights": "Todos los derechos reservados.",
+    "columns": {
+      "account": "Cuenta",
+      "resources": "Recursos"
+    },
+    "links": {
+      "account_setting": "Configuración de cuenta",
+      "update_email": "Actualizar correo electrónico",
+      "quick_links": "Enlaces rápidos",
+      "why_it_matters": "Por qué es importante"
+    }
+  },
+  "hero": {
+    "profileAlt": "Logo de conexión de XF Email Hub",
+    "handle": "@xfemailhub",
+    "title": "Bienvenido a XF Email Hub",
+    "subtitle": "Tu centro único para confirmar, actualizar y proteger la dirección de correo electrónico vinculada a tu cuenta.",
+    "primaryCta": "Haz clic aquí para actualizar",
+    "secondaryCta": "Ver configuración de cuenta"
+  },
+  "accountSettings": {
+    "eyebrow": "Configuración de cuenta",
+    "title": "Configuración de cuenta XF",
+    "description": "Asegúrate de no perder nunca actualizaciones importantes. Tómate un momento para confirmar o actualizar tu dirección de correo electrónico hoy para un servicio sin interrupciones.",
+    "points": [
+      {
+        "title": "Stay informed",
+        "description": "Verified addresses keep account alerts and receipts arriving on time."
+      },
+      {
+        "title": "Avoid service interruption",
+        "description": "An outdated email can delay important notices about your account."
+      },
+      {
+        "title": "Keep your account secure",
+        "description": "A confirmed email lets us reach you quickly if anything looks unusual."
+      }
+    ]
+  },
+  "links": {
+    "eyebrow": "Enlaces rápidos",
+    "title": "Todo en un solo lugar",
+    "subtitle": "Toca un enlace a continuación para administrar tu cuenta de XF Email Hub.",
+    "items": [
+      {
+        "key": "update",
+        "label": "Click here to update",
+        "description": "Confirm or change the email address linked to your account",
+        "href": "https://acollins0050.wixstudio.com/my-site"
+      },
+      {
+        "key": "security",
+        "label": "Account security",
+        "description": "Review login activity and protect your account",
+        "href": "#account-settings"
+      },
+      {
+        "key": "notifications",
+        "label": "Notification preferences",
+        "description": "Choose which updates you want to receive",
+        "href": "#account-settings"
+      },
+      {
+        "key": "help",
+        "label": "Help center",
+        "description": "Find answers to common account questions",
+        "href": "#links"
+      },
+      {
+        "key": "support",
+        "label": "Contact support",
+        "description": "Reach our team for help with your account",
+        "href": "#cta"
+      }
+    ]
+  },
+  "values": {
+    "eyebrow": "Por qué es importante",
+    "title": "Confirmar tu correo electrónico mantiene todo funcionando sin problemas",
+    "subtitle": "Una dirección de correo electrónico verificada es la forma más rápida de mantenerte conectado a tu cuenta.",
+    "items": [
+      {
+        "title": "Uninterrupted service",
+        "description": "Verified contact details ensure you keep receiving account alerts, receipts, and security notices without delay."
+      },
+      {
+        "title": "Faster support",
+        "description": "Our team can reach you quickly and resolve account questions without back and forth."
+      },
+      {
+        "title": "Stronger security",
+        "description": "A confirmed email helps us flag unusual activity and protect your account sooner."
+      }
+    ]
+  }
+}

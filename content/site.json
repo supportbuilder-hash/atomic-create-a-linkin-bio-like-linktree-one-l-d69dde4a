@@ -1,0 +1,47 @@
+{
+  "brand": {
+    "name": "XF Email Hub",
+    "tagline": "Confirm your email, stay connected.",
+    "logoUrl": null
+  },
+  "navLinks": [
+    {
+      "key": "home",
+      "href": "/"
+    },
+    {
+      "key": "account_setting",
+      "href": "#account-settings"
+    },
+    {
+      "key": "update_email",
+      "href": "#cta"
+    }
+  ],
+  "primaryCta": {
+    "key": "primary",
+    "href": "https://acollins0050.wixstudio.com/my-site"
+  },
+  "footerColumns": [
+    {
+      "key": "account",
+      "links": [
+        { "key": "account_setting", "href": "#account-settings" },
+        { "key": "update_email", "href": "#cta" }
+      ]
+    },
+    {
+      "key": "resources",
+      "links": [
+        { "key": "quick_links", "href": "#links" },
+        { "key": "why_it_matters", "href": "#values" }
+      ]
+    }
+  ],
+  "socialLinks": [],
+  "motion": {
+    "intensity": 3
+  },
+  "navbarVariant": "minimal",
+  "footerVariant": "columns"
+}
